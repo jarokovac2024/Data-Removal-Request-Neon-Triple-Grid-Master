@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Data | Neon Triple Grid Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="icon.png" alt="Neon Triple Grid Master Icon" class="game-icon">
+            <h1>Neon Triple Grid Master</h1>
+            <p class="subtitle">Data Removal Request</p>
+        </header>
+
+        <main>
+            <div class="form-card">
+                <form id="deletionForm">
+                    <label for="nickname">Player Nickname</label>
+                    <input type="text" id="nickname" name="nickname" placeholder="Enter your name..." required>
+
+                    <label for="reason">Reason for deletion (optional)</label>
+                    <select id="reason" name="reason">
+                        <option value="privacy">Privacy Concerns</option>
+                        <option value="restart">Want to start over</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <div class="warning-box">
+                        <p><strong>Warning:</strong> This action is irreversible. All your progress, neon chips, and leaderboard positions will be permanently deleted.</p>
+                    </div>
+
+                    <button type="submit" class="btn-delete">DELETE MY DATA</button>
+                </form>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Neon Triple Grid Master. All rights reserved.</p>
+            <p class="privacy-note">According to our Privacy Policy, data removal may take up to 30 days to process.</p>
+        </footer>
+    </div>
+</body>
+</html>
